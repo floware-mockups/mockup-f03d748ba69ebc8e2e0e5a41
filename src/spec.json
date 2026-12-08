@@ -1,0 +1,285 @@
+{
+  "title": "Inventario degli arredi scolastici",
+  "description": "Catalogo degli arredi per aula, quantità e stato di conservazione, con elenchi per categoria e controlli degli interventi necessari.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "inventario-arredi",
+      "title": "Arredi per aula",
+      "description": "Panoramica degli arredi presenti nelle aule e del loro stato.",
+      "metrics": [
+        {
+          "label": "Aule censite",
+          "value": "8"
+        },
+        {
+          "label": "Arredi registrati",
+          "value": "64"
+        },
+        {
+          "label": "In buono stato",
+          "value": "42"
+        },
+        {
+          "label": "Da verificare",
+          "value": "12"
+        }
+      ],
+      "columns": [
+        "Aula",
+        "Categoria",
+        "Arredo",
+        "Quantità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Aula Lumo",
+          "Sedute",
+          "Sedia",
+          "24",
+          "Buono"
+        ],
+        [
+          "Aula Vela",
+          "Tavoli",
+          "Banco doppio",
+          "12",
+          "Buono"
+        ],
+        [
+          "Aula Nubi",
+          "Contenitori",
+          "Armadio basso",
+          "2",
+          "Da verificare"
+        ],
+        [
+          "Aula Riva",
+          "Sedute",
+          "Sedia",
+          "22",
+          "Buono"
+        ],
+        [
+          "Aula Brina",
+          "Tavoli",
+          "Tavolo docente",
+          "1",
+          "Da riparare"
+        ],
+        [
+          "Aula Duna",
+          "Contenitori",
+          "Scaffale",
+          "3",
+          "Buono"
+        ],
+        [
+          "Aula Prisma",
+          "Sedute",
+          "Sedia",
+          "20",
+          "Da verificare"
+        ],
+        [
+          "Aula Cobalto",
+          "Tavoli",
+          "Banco doppio",
+          "10",
+          "Buono"
+        ]
+      ],
+      "form": [
+        "Aula",
+        "Categoria",
+        "Arredo",
+        "Quantità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "categorie-arredi",
+      "title": "Categorie e dotazioni",
+      "description": "Elenco delle tipologie di arredo e delle quantità assegnate agli ambienti scolastici.",
+      "metrics": [
+        {
+          "label": "Categorie",
+          "value": "4"
+        },
+        {
+          "label": "Dotazioni elencate",
+          "value": "8"
+        },
+        {
+          "label": "Aule interessate",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Categoria",
+        "Arredo",
+        "Aula",
+        "Quantità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Sedute",
+          "Sedia",
+          "Aula Lumo",
+          "24",
+          "Buono"
+        ],
+        [
+          "Sedute",
+          "Sedia",
+          "Aula Riva",
+          "22",
+          "Buono"
+        ],
+        [
+          "Sedute",
+          "Sedia",
+          "Aula Prisma",
+          "20",
+          "Da verificare"
+        ],
+        [
+          "Tavoli",
+          "Banco doppio",
+          "Aula Vela",
+          "12",
+          "Buono"
+        ],
+        [
+          "Tavoli",
+          "Tavolo docente",
+          "Aula Brina",
+          "1",
+          "Da riparare"
+        ],
+        [
+          "Contenitori",
+          "Armadio basso",
+          "Aula Nubi",
+          "2",
+          "Da verificare"
+        ],
+        [
+          "Contenitori",
+          "Scaffale",
+          "Aula Duna",
+          "3",
+          "Buono"
+        ],
+        [
+          "Supporti",
+          "Lavagna mobile",
+          "Aula Riva",
+          "1",
+          "Buono"
+        ]
+      ],
+      "form": [
+        "Categoria",
+        "Arredo",
+        "Aula",
+        "Quantità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "stato-conservazione",
+      "title": "Stato di conservazione",
+      "description": "Arredi da controllare o riparare, insieme agli elementi già verificati.",
+      "metrics": [
+        {
+          "label": "Buono stato",
+          "value": "5"
+        },
+        {
+          "label": "Da verificare",
+          "value": "2"
+        },
+        {
+          "label": "Da riparare",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Arredo",
+        "Aula",
+        "Categoria",
+        "Quantità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Sedia",
+          "Aula Lumo",
+          "Sedute",
+          "24",
+          "Buono"
+        ],
+        [
+          "Banco doppio",
+          "Aula Vela",
+          "Tavoli",
+          "12",
+          "Buono"
+        ],
+        [
+          "Armadio basso",
+          "Aula Nubi",
+          "Contenitori",
+          "2",
+          "Da verificare"
+        ],
+        [
+          "Sedia",
+          "Aula Riva",
+          "Sedute",
+          "22",
+          "Buono"
+        ],
+        [
+          "Tavolo docente",
+          "Aula Brina",
+          "Tavoli",
+          "1",
+          "Da riparare"
+        ],
+        [
+          "Scaffale",
+          "Aula Duna",
+          "Contenitori",
+          "3",
+          "Buono"
+        ],
+        [
+          "Sedia",
+          "Aula Prisma",
+          "Sedute",
+          "20",
+          "Da verificare"
+        ],
+        [
+          "Banco doppio",
+          "Aula Cobalto",
+          "Tavoli",
+          "10",
+          "Buono"
+        ]
+      ],
+      "form": [
+        "Arredo",
+        "Aula",
+        "Categoria",
+        "Quantità",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
